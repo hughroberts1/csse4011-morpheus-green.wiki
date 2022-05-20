@@ -17,4 +17,4 @@ Hugh will be responsible for the following things in this project:
 
 ## Team Photo
 
-![team_photo](img/team_photo.jpg)
+![](https://github.com/hughroberts1/csse4011-morpheus-green/blob/main/milestone/img/team_photo.jpg)
