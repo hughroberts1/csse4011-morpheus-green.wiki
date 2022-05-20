@@ -45,7 +45,7 @@ work.
 
 0. Hardware Block Diagram. 
 
-    ![hardware](img/mobile_block.drawio.png)
+![](https://github.com/hughroberts1/csse4011-morpheus-green/blob/main/milestone/img/mobile_block.drawio.png)
     
 
 1. Mobile flowchart. 
