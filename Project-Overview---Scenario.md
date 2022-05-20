@@ -50,16 +50,16 @@ work.
 
 1. Mobile flowchart. 
 
-    ![mobile](img/mobile_flowchart.drawio.png)
-    
+![](https://github.com/hughroberts1/csse4011-morpheus-green/blob/main/milestone/img/mobile_flowchart.drawio.png)
+
 2. Base flowchart. 
     
-    ![base](img/base_flowchart.drawio.png)
+![](https://github.com/hughroberts1/csse4011-morpheus-green/blob/main/milestone/img/base_flowchart.drawio.png)
     
     
 3. PC flowchart. 
 
-    ![pc](img/pc_flowchart.drawio.png)
+https://github.com/hughroberts1/csse4011-morpheus-green/blob/main/milestone/img/pc_flowchart.drawio.png
     
     
 
@@ -80,7 +80,7 @@ All of the sensor data will be stored as floats for decimal precision. All of th
 
 ### Protocol Message Diagram 
 
-![protocol_diagram](img/protocol_diagram.png)
+![](https://github.com/hughroberts1/csse4011-morpheus-green/blob/main/milestone/img/protocol_diagram.png)
 
 ## Algorithms schemes used
 ### e.g. Machine learning approaches
